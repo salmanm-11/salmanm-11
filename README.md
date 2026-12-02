@@ -375,7 +375,7 @@ improving:
 
 <div align="center">
 
-### 🤝 Let's build something together
+### 🤝  LET'S CONNECT
 
 *⚡ Turning data into insights · 🚀 Turning ideas into solutions*
 
