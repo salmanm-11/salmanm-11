@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d9ff,50:6a11cb,100:2575fc&height=260&section=header&text=SALMAN%20MOHAMMED&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=Data%20Analyst%20%E2%80%A2%20ML%20Enthusiast%20%E2%80%A2%20IoT%20%26%20Software%20Developer&descSize=18&descAlignY=58" width="100%"/>
-
-<a href="https://github.com/salmanm-11">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=700&height=50&lines=%24+turning_data_into_insights()%3B;%24+turning_ideas_into_solutions()%3B;%24+building_dashboards_%26_ERPs()%3B;%24+founder+%40+Hiroaxis+Technologies" alt="typing" />
-</a>
+<img src="header.svg" width="100%" alt="Salman Mohammed" />
 
 <br/><br/>
 
@@ -50,10 +46,12 @@ class Salman:
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,mysql,pandas,numpy,sklearn,arduino,git,github,vscode&perline=9" alt="skills" />
+<img src="https://skillicons.dev/icons?i=py,mysql,sklearn,arduino,git,github,vscode&perline=7" alt="skills" />
 
 <br/><br/>
 
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
@@ -72,32 +70,42 @@ class Salman:
 <td width="50%" valign="top">
 
 ### 📊 Data Analytics & BI
-**🏥 Hospital Medical Data Analysis**
-`SQL` `MySQL` `Excel`
+
+**🏥 Hospital Medical Data Analysis**<br/>
+`SQL` `MySQL` `Excel`<br/>
 Healthcare data querying and pattern discovery.
 
-**🛍️ Shopping Trends Analysis**
-`Python` `Excel` `Power BI`
+**🛍️ Shopping Trends Analysis**<br/>
+`Python` `Excel` `Power BI`<br/>
 Customer behaviour and revenue across multiple malls.
 
-**📈 BI Dashboards**
-`Power BI` `DAX` `Power Query`
+**📈 BI Dashboards**<br/>
+`Power BI` `DAX` `Power Query`<br/>
 KPI tracking and performance monitoring.
+
+**🧮 Exploratory Data Analysis**<br/>
+`Python` `Pandas` `NumPy`<br/>
+Cleaning, statistics and visual storytelling.
 
 </td>
 <td width="50%" valign="top">
 
 ### 🤖 ML & 🌐 IoT
-**🧠 Classification & Clustering**
-`Python` `Scikit-learn` `Orange`
+
+**🧠 Classification & Clustering**<br/>
+`Python` `Scikit-learn` `Orange`<br/>
 Model experiments and pattern grouping.
 
-**🌱 Smart Irrigation System**
-`Arduino` `Sensors`
+**🔮 Predictive Analytics**<br/>
+`Python` `ML`<br/>
+Data-driven prediction techniques.
+
+**🌱 Smart Irrigation System**<br/>
+`Arduino` `Sensors`<br/>
 Sensor-driven automated irrigation.
 
-**🐾 Smart Pet Feeder · 🌾 Soil Health Monitor**
-`Arduino` `IoT`
+**🐾 Smart Pet Feeder · 🌾 Soil Health Monitor**<br/>
+`Arduino` `IoT`<br/>
 Embedded automation and smart agriculture.
 
 </td>
@@ -180,6 +188,8 @@ improving: [Full-stack development, Database architecture, Business process auto
 
 *⚡ Turning data into insights · 🚀 Turning ideas into solutions*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2575fc,50:6a11cb,100:00d9ff&height=120&section=footer" width="100%"/>
+<br/>
+
+<img src="footer.svg" width="100%" alt="footer" />
 
 </div>
