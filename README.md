@@ -1,195 +1,403 @@
 <div align="center">
 
-<img src="header.svg" width="100%" alt="Salman Mohammed" />
+# 👨‍💻 SALMAN MOHAMMED
 
-<br/><br/>
+### `DATA ANALYST` · `ML ENTHUSIAST` · `IoT DEVELOPER` · `SOFTWARE DEVELOPER`
 
-![Profile Views](https://komarev.com/ghpvc/?username=salmanm-11&label=VISITORS&color=6a11cb&style=for-the-badge)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-00d9ff?style=for-the-badge&logo=googlechrome&logoColor=black)](YOUR_PORTFOLIO_URL)
-[![Email](https://img.shields.io/badge/Email-Hire%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
-
-</div>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Transforming+Data+into+Insights;Building+Intelligent+Systems;Engineering+Business+Solutions;Exploring+the+Future+of+Technology" />
 
 <br/>
 
-## 👨‍💻 `whoami`
+**Turning Data into Insights. Turning Ideas into Solutions.**
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/salmanm-11)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/salmanm-11/portfolio)
+[![Profile Views](https://komarev.com/ghpvc/?username=salmanm-11&style=for-the-badge&color=blueviolet)](https://github.com/salmanm-11)
+
+</div>
+
+---
+
+## ⚡ ABOUT ME
+
+Hi, I'm **Salman**, a technology enthusiast passionate about transforming raw data into meaningful insights and turning innovative ideas into practical software solutions.
+
+My interests span across **Data Analytics, Business Intelligence, Machine Learning, Artificial Intelligence, Internet of Things (IoT), and Full-Stack Software Development.**
+
+I enjoy working at the intersection of data and technology — analyzing complex datasets, developing intelligent systems, building interactive dashboards, and engineering customized business applications.
+
+Alongside my technical learning journey, I independently develop business software solutions under **Hiroaxis Technologies**.
 
 ```python
-class Salman:
-    role     = "Data Analyst"
-    based_in = "Trivandrum, Kerala 🇮🇳"
-    company  = "Hiroaxis Technologies"
-    stack    = ["SQL", "Python", "Power BI", "Tableau", "Excel"]
-    explores = ["Machine Learning", "IoT", "ERP Systems", "Automation"]
-    status   = "Open to Junior Data Analyst / BI roles 🟢"
+class SalmanMohammed:
+
+    def __init__(self):
+        self.role = [
+            "Data Analyst",
+            "Machine Learning Enthusiast",
+            "IoT Developer",
+            "Freelance Software Developer"
+        ]
+
+        self.interests = [
+            "Data Analytics",
+            "Business Intelligence",
+            "Machine Learning",
+            "Artificial Intelligence",
+            "Internet of Things",
+            "Full-Stack Development",
+            "ERP & Business Automation"
+        ]
+
+        self.current_focus = [
+            "Advanced SQL & Python",
+            "Power BI & Data Visualization",
+            "Machine Learning",
+            "Data Engineering",
+            "Software Architecture"
+        ]
+
+        self.company = "Hiroaxis Technologies"
 
     def mission(self):
-        return "Turning raw data into decisions, and ideas into software."
+        return "Turning technology into meaningful solutions."
+
+
+me = SalmanMohammed()
 ```
 
-<br/>
+---
 
-## 📟 At a Glance
+## 🧠 WHAT I DO
+
+<table>
+<tr>
+<td width="50%">
+
+### 📊 Data Analytics
+Transforming raw data into meaningful insights through data cleaning, exploration, statistical analysis, and visualization.
+
+</td>
+<td width="50%">
+
+### 🤖 Machine Learning
+Exploring classification, clustering, predictive analytics, and intelligent data-driven systems.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🌐 IoT Development
+Designing connected systems, smart automation solutions, sensor-based applications, and embedded technologies.
+
+</td>
+<td width="50%">
+
+### 💻 Software Engineering
+Developing customized business applications, ERP platforms, database-driven systems, and operational software.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ TECHNOLOGY STACK
+
+### 📊 Data Analytics & Business Intelligence
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,mysql" />
+</p>
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+
+- SQL & MySQL
+- Python, Pandas & NumPy
+- Power BI & Tableau
+- Looker Studio
+- Advanced Microsoft Excel
+- Power Query & Data Modeling
+- Exploratory Data Analysis (EDA)
+- Data Cleaning & Transformation
+- Statistical Analysis
+- Dashboard Development
+- Business Intelligence & Reporting
+
+### 🤖 Machine Learning & AI
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,sklearn" />
+</p>
+
+- Machine Learning Fundamentals
+- Classification Algorithms
+- Clustering Techniques
+- Predictive Analytics
+- Data Preprocessing
+- Scikit-learn
+- Orange Data Mining
+
+### 🌐 Internet of Things
+
+<p>
+<img src="https://skillicons.dev/icons?i=arduino" />
+</p>
+
+- Arduino & NodeMCU ESP8266
+- Sensors & Embedded Systems
+- Smart Automation
+- IoT-Based Monitoring Systems
+- Hardware & Software Integration
+- Smart Agriculture Applications
+
+### 💻 Software Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,ts,js,html,css,react,git,github,vscode" />
+</p>
+
+- Full-Stack Application Development
+- Business Management Systems
+- ERP & Operational Software
+- Database Management
+- Business Process Automation
+- Software Customization
+- Application Testing & Debugging
+- User Interface Development
+
+---
+
+## 🚀 FEATURED PROJECTS
+
+### 📊 DATA ANALYTICS & BUSINESS INTELLIGENCE
+
+<table>
+<tr>
+<td width="50%">
+
+#### 🏥 Hospital Medical Data Analysis
+
+**Technologies:** SQL · MySQL · Excel
+
+- Healthcare dataset exploration.
+- SQL-based data analysis.
+- Data querying and transformation.
+- Identifying meaningful patterns.
+- Generating analytical insights.
+
+</td>
+<td width="50%">
+
+#### 🛍️ Shopping Trends Analysis
+
+**Technologies:** Python · Excel · Power BI
+
+- Shopping trends across multiple malls.
+- Customer purchasing behavior.
+- Sales and revenue exploration.
+- Business performance analysis.
+- Data-driven insights.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+#### 📈 Business Intelligence Dashboards
+
+**Technologies:** Power BI · DAX · Power Query
+
+- Interactive dashboards.
+- Business performance monitoring.
+- KPI tracking.
+- Data visualization.
+- Analytical reporting.
+
+</td>
+<td width="50%">
+
+#### 🧮 Exploratory Data Analysis
+
+**Technologies:** Python · Pandas · NumPy
+
+- Data preprocessing.
+- Statistical exploration.
+- Pattern identification.
+- Data visualization.
+- Analytical interpretation.
+
+</td>
+</tr>
+</table>
+
+### 🤖 MACHINE LEARNING PROJECTS
+
+| Project | Description | Technologies |
+|---|---|---|
+| Classification Analysis | Exploring classification algorithms and model experimentation. | Python, Scikit-learn |
+| Clustering Analysis | Identifying hidden patterns and grouping similar observations. | Python, Orange Data Mining |
+| Predictive Analytics | Exploring data-driven prediction techniques. | Python, Machine Learning |
+
+### 🌐 IoT & SMART TECHNOLOGY PROJECTS
+
+| Project | Description | Technologies |
+|---|---|---|
+| 🌱 Smart Irrigation System | Automated irrigation using sensors and connected hardware. | Arduino, IoT |
+| 🐾 Smart Pet Feeder | Automated pet feeding mechanism. | Arduino, Embedded Systems |
+| 🌾 Agriculture Soil Health Monitor | Smart agricultural monitoring concept. | IoT, Sensors |
+
+---
+
+## 💼 INDEPENDENT SOFTWARE DEVELOPMENT
 
 <div align="center">
 
-| 🎓 Education | 💼 Experience | 🏢 Company | 🎯 Focus |
-|:---:|:---:|:---:|:---:|
-| BBA, University of Kerala | Data Analyst Intern, Rubixe | Hiroaxis Technologies | Analytics · ML · IoT |
+### 🚀 HIROAXIS TECHNOLOGIES
+
+**Independent Software Development & Business Automation**
+
+*Engineering practical technology solutions for real-world business operations.*
 
 </div>
 
-<br/>
+I independently develop customized software solutions under **Hiroaxis Technologies**, focusing on business automation, operational efficiency, database management, and application development.
 
-## 🧰 Tech Arsenal
+### 🥋 01 — Academy Management System
+
+**Industry:** Education · Sports · Martial Arts Management
+
+A customized management application designed to simplify the daily operations of martial arts training institutes.
+
+**Core Features**
+
+- Student Registration & Profile Management
+- Student Photo & ID Management
+- Membership & Monthly Fee Tracking
+- Membership Expiry Monitoring
+- Automated Membership Renewal Workflows
+- Attendance Management
+- Coach & Staff Records
+- Student Registration Numbers
+- Belt Grading Management
+- Competition & Event Management
+- Venue Management
+- Dashboard & Reporting
+
+**Core Focus:** Student Management · Membership Management · Business Automation · Application Development
+
+---
+
+### 🚚 02 — Subscription & Delivery Logistics ERP
+
+**Industry:** Subscription Management · Billing · Logistics · Operations
+
+A full-stack subscription management and logistics ERP engineered to streamline recurring billing, customer lifecycles, and scheduled daily delivery operations.
+
+**Core Features**
+
+- Subscription & Customer Lifecycle Management
+- Recurring Billing Automation
+- Automated Invoice Generation
+- Daily Delivery Scheduling
+- Delivery Dispatch Management
+- Multi-Device Database Synchronization
+- Offline-First Local Data Persistence
+- Remote Cloud-Based Licensing Control
+- Remote Software Kill-Switch Management
+
+**Technical Highlights**
+
+- Multi-device data synchronization.
+- Local-first architecture for offline operations.
+- Automated billing and invoice workflows.
+- Centralized operational management.
+- Remote licensing and software control.
+
+**Core Focus:** Full-Stack Development · ERP Architecture · Database Synchronization · Billing Automation · Logistics Management
+
+---
+
+## 📈 GITHUB STATISTICS
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,mysql,sklearn,arduino,git,github,vscode&perline=7" alt="skills" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=salmanm-11&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=salmanm-11&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=salmanm-11&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🎯 CURRENTLY EXPLORING
+
+```yaml
+learning:
+  - Advanced SQL & Python
+  - Machine Learning & Predictive Analytics
+  - Advanced Power BI
+  - Data Engineering Fundamentals
+
+building:
+  - Business Management Applications
+  - Subscription & Logistics ERP
+  - Intelligent Data Analytics Tools
+  - IoT & Smart Automation Systems
+
+improving:
+  - Full-Stack Development
+  - Database Architecture
+  - Software Engineering
+  - Business Process Automation
+```
+
+---
+
+## 🎓 EDUCATION & CERTIFICATIONS
+
+| Qualification | Institution |
+|---|---|
+| Bachelor of Business Administration (BBA) | Kerala University |
+| Certified Data Analyst | IABAC |
+| Data Analytics Training | DataMites |
+
+---
+
+## 🤝 LET'S CONNECT
+
+I'm always interested in connecting with professionals, collaborating on innovative projects, exploring emerging technologies, and building meaningful solutions.
+
+Whether it's analyzing complex datasets, developing intelligent applications, engineering IoT systems, or building business automation platforms, I'm always excited to create something impactful.
+
+<div align="center">
+
+### 💬 OPEN TO COLLABORATION & OPPORTUNITIES
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/salmanm-11)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/salmanm-11/portfolio)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
 
 <br/><br/>
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=flat-square&logo=looker&logoColor=white)
-![Orange](https://img.shields.io/badge/Orange_Data_Mining-FF6600?style=flat-square)
-![NodeMCU](https://img.shields.io/badge/NodeMCU_ESP8266-E7352C?style=flat-square&logo=espressif&logoColor=white)
-
-</div>
+**⚡ TURNING DATA INTO INSIGHTS.**  
+**🚀 TURNING IDEAS INTO SOLUTIONS.**
 
 <br/>
 
-## 🚀 Featured Work
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 📊 Data Analytics & BI
-
-**🏥 Hospital Medical Data Analysis**<br/>
-`SQL` `MySQL` `Excel`<br/>
-Healthcare data querying and pattern discovery.
-
-**🛍️ Shopping Trends Analysis**<br/>
-`Python` `Excel` `Power BI`<br/>
-Customer behaviour and revenue across multiple malls.
-
-**📈 BI Dashboards**<br/>
-`Power BI` `DAX` `Power Query`<br/>
-KPI tracking and performance monitoring.
-
-**🧮 Exploratory Data Analysis**<br/>
-`Python` `Pandas` `NumPy`<br/>
-Cleaning, statistics and visual storytelling.
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 ML & 🌐 IoT
-
-**🧠 Classification & Clustering**<br/>
-`Python` `Scikit-learn` `Orange`<br/>
-Model experiments and pattern grouping.
-
-**🔮 Predictive Analytics**<br/>
-`Python` `ML`<br/>
-Data-driven prediction techniques.
-
-**🌱 Smart Irrigation System**<br/>
-`Arduino` `Sensors`<br/>
-Sensor-driven automated irrigation.
-
-**🐾 Smart Pet Feeder · 🌾 Soil Health Monitor**<br/>
-`Arduino` `IoT`<br/>
-Embedded automation and smart agriculture.
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## 🏢 Hiroaxis Technologies
-
-> *Practical software for real-world business operations.*
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🥋 Academy Management System
-Operations platform for martial arts and sports institutes.
-
-- 🪪 Student profiles, photos and IDs
-- 💳 Fee tracking and auto-renewals
-- 🗓️ Attendance, belt grading, events
-- 📊 Dashboard and reports
-
-</td>
-<td width="50%" valign="top">
-
-### 🚚 Subscription & Delivery ERP
-Full-stack billing and logistics system.
-
-- 🔁 Recurring billing and auto-invoices
-- 🛵 Daily delivery scheduling and dispatch
-- 🔄 Offline-first with multi-device sync
-- 🔐 Remote licensing and kill-switch
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## 🎯 Currently
-
-```yaml
-learning:  [Advanced SQL & Python, Machine Learning, Advanced Power BI, Data Engineering]
-building:  [AI-powered data analysis tools, Subscription & Logistics ERP, IoT automation]
-improving: [Full-stack development, Database architecture, Business process automation]
-```
-
-<br/>
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=salmanm-11&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d9ff&icon_color=8a2be2" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=salmanm-11&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d9ff" />
-
-<img src="https://streak-stats.demolab.com?user=salmanm-11&theme=tokyonight&hide_border=true&background=0d1117&ring=8a2be2&fire=00d9ff&currStreakLabel=00d9ff" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=salmanm-11&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=salmanm-11&theme=tokyo-night&hide_border=true&area=true&bg_color=0d1117&color=00d9ff&line=8a2be2&point=ffffff" width="100%" />
-
-</div>
-
-<br/>
-
-## 🎓 Education & Certifications
-
-- 🎓 **BBA**, University of Kerala (2024)
-- 📜 **Certified Data Analyst**, IABAC
-- 📜 **Data Analytics Training**, DataMites
-
-<br/>
-
-<div align="center">
-
-### 🤝 Let's build something together
-
-*⚡ Turning data into insights · 🚀 Turning ideas into solutions*
-
-<br/>
-
-<img src="footer.svg" width="100%" alt="footer" />
+*Thanks for visiting my GitHub profile!*
 
 </div>
