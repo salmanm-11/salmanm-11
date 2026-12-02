@@ -379,21 +379,9 @@ improving:
 
 *⚡ Turning data into insights · 🚀 Turning ideas into solutions*
 
-<div align="center">
+<br/>
 
-<img src="https://skillicons.dev/icons?i=py,mysql,sklearn,arduino,git,github,vscode&perline=7" alt="skills" />
-
-<br/><br/>
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=flat-square&logo=looker&logoColor=white)
-![Orange](https://img.shields.io/badge/Orange_Data_Mining-FF6600?style=flat-square)
-![NodeMCU](https://img.shields.io/badge/NodeMCU_ESP8266-E7352C?style=flat-square&logo=espressif&logoColor=white)
+<img src="footer.svg" width="100%" alt="footer" />
 
 </div>
-
 </div>
