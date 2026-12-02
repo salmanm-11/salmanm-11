@@ -436,3 +436,8 @@ improving:
     <animateTransform attributeName="transform" type="translate" from="-500 0" to="0 0" dur="14s" repeatCount="indefinite"/>
   </path>
 </svg>
+<br/>
+
+<img src="footer.svg" width="100%" alt="footer" />
+
+</div>
