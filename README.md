@@ -365,39 +365,20 @@ improving:
 
 ---
 
-## 🎓 EDUCATION & CERTIFICATIONS
+## 🎓 Education & Certifications
 
-| Qualification | Institution |
-|---|---|
-| Bachelor of Business Administration (BBA) | Kerala University |
-| Certified Data Analyst | IABAC |
-| Data Analytics Training | DataMites |
+- 🎓 **BBA**, University of Kerala (2024)
+- 📜 **Certified Data Analyst**, IABAC
+- 📜 **Data Analytics Training**, DataMites
 
----
-
-## 🤝 LET'S CONNECT
-
-I'm always interested in connecting with professionals, collaborating on innovative projects, exploring emerging technologies, and building meaningful solutions.
-
-Whether it's analyzing complex datasets, developing intelligent applications, engineering IoT systems, or building business automation platforms, I'm always excited to create something impactful.
+<br/>
 
 <div align="center">
 
-### 💬 OPEN TO COLLABORATION & OPPORTUNITIES
+### 🤝 Let's build something together
 
-<br/>
+*⚡ Turning data into insights · 🚀 Turning ideas into solutions*
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/salmanm-11)
-[![Portfolio](https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/salmanm-11/portfolio)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
-
-<br/><br/>
-
-**⚡ TURNING DATA INTO INSIGHTS.**  
-**🚀 TURNING IDEAS INTO SOLUTIONS.**
-
-<br/>
-
-*Thanks for visiting my GitHub profile!*
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2575fc,50:6a11cb,100:00d9ff&height=120&section=footer" width="100%"/>
 
 </div>
