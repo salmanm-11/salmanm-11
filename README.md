@@ -379,9 +379,60 @@ improving:
 
 *⚡ Turning data into insights · 🚀 Turning ideas into solutions*
 
-<br/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-label="Salman Mohammed - Data Analyst, ML Enthusiast, IoT and Software Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#1b1140"/>
+    </linearGradient>
+    <linearGradient id="w1" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#00d9ff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#8a2be2" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="w2" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#8a2be2" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#2575fc" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#00d9ff"/>
+    </linearGradient>
+  </defs>
 
-<img src="footer.svg" width="100%" alt="footer" />
+  <rect width="1000" height="280" fill="url(#bg)"/>
 
-</div>
-</div>
+  <g fill="#00d9ff">
+    <circle cx="90" cy="50" r="2"><animate attributeName="opacity" values="0.2;1;0.2" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="240" cy="30" r="1.5"><animate attributeName="opacity" values="1;0.2;1" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="420" cy="55" r="2"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="610" cy="28" r="1.5"><animate attributeName="opacity" values="1;0.2;1" dur="3.5s" repeatCount="indefinite"/></circle>
+    <circle cx="780" cy="52" r="2"><animate attributeName="opacity" values="0.2;1;0.2" dur="4.5s" repeatCount="indefinite"/></circle>
+    <circle cx="920" cy="34" r="1.5"><animate attributeName="opacity" values="1;0.2;1" dur="3s" repeatCount="indefinite"/></circle>
+  </g>
+  <g fill="#8a2be2">
+    <circle cx="160" cy="80" r="1.5"><animate attributeName="opacity" values="1;0.2;1" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="520" cy="22" r="2"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="860" cy="85" r="1.5"><animate attributeName="opacity" values="1;0.2;1" dur="4.2s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <text x="500" y="108" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="5" fill="url(#title)">SALMAN MOHAMMED</text>
+  <text x="500" y="148" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" letter-spacing="3" fill="#cbd5e1">DATA ANALYST  •  ML ENTHUSIAST  •  IoT &amp; SOFTWARE DEVELOPER</text>
+
+  <g font-family="'Courier New', Consolas, monospace" font-size="21" fill="#00d9ff" text-anchor="middle">
+    <text x="500" y="190" opacity="0">$ turning_data_into_insights();
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.22;0.25;1" dur="12s" repeatCount="indefinite"/></text>
+    <text x="500" y="190" opacity="0">$ turning_ideas_into_solutions();
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.25;0.28;0.47;0.5;1" dur="12s" repeatCount="indefinite"/></text>
+    <text x="500" y="190" opacity="0">$ building_dashboards_and_ERPs();
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.5;0.53;0.72;0.75;1" dur="12s" repeatCount="indefinite"/></text>
+    <text x="500" y="190" opacity="0">$ founder @ Hiroaxis Technologies
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.75;0.78;0.97;1" dur="12s" repeatCount="indefinite"/></text>
+  </g>
+
+  <path d="M0 232 q125 -28 250 0 t250 0 t250 0 t250 0 t250 0 t250 0 t250 0 t250 0 V280 H0 Z" fill="url(#w1)">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-500 0" dur="10s" repeatCount="indefinite"/>
+  </path>
+  <path d="M0 246 q125 24 250 0 t250 0 t250 0 t250 0 t250 0 t250 0 t250 0 t250 0 V280 H0 Z" fill="url(#w2)">
+    <animateTransform attributeName="transform" type="translate" from="-500 0" to="0 0" dur="14s" repeatCount="indefinite"/>
+  </path>
+</svg>
