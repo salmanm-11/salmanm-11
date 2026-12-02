@@ -371,11 +371,8 @@ improving:
 - 📜 **Certified Data Analyst**, IABAC
 - 📜 **Data Analytics Training**, DataMites
 
-<br/>
+*⚡ Turning data into insights · 🚀 Turning ideas into solutions*
 
-<div align="center">
-
-### 🤝  LET'S CONNECT
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2575fc,50:6a11cb,100:00d9ff&height=120&section=footer" width="100%"/>
 
 </div>
