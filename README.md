@@ -1,4 +1,4 @@
-<p align="center"><img src="./pixel-hands.gif" width="100%" alt="Two digital hands meet in a flash of light"></p>
+<p align="center"><img src="./hands-wide-576x172.gif" width="100%" alt="Two digital hands meet in a flash of light"></p>
 
 <div align="center">
 
