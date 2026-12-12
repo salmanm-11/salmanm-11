@@ -1,3 +1,5 @@
+<p align="center"><img src="./pixel-hands.gif" width="100%" alt="Two digital hands meet in a flash of light"></p>
+
 <div align="center">
 
 # 👨‍💻 SALMAN MOHAMMED
