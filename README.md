@@ -281,6 +281,19 @@ Developing customized business applications, ERP platforms, database-driven syst
 
 <table>
 <tr>
+<td colspan="2">
+
+#### 🔎 [RiskLens – AI-Powered Business Risk Monitor](https://github.com/salmanm-11/RiskLens-AI-Powered-Business-Risk-Monitor)
+
+**Technologies:** Python · Pandas · DuckDB · statsmodels · scikit-learn · Streamlit · Plotly
+
+- Tracks monthly trends using historical Indian economic data or an uploaded CSV.
+- Shows business pressure alongside Isolation Forest alerts so finance teams can spot risks even when no anomaly is flagged.
+- Compares forecasts and generates a management brief.
+
+</td>
+</tr>
+<tr>
 <td width="50%">
 
 #### 🏥 [Hospital Medical Data Analysis](https://github.com/salmanm-11/Hospital-Medical-Data-Analysis-)
